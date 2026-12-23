@@ -26,7 +26,7 @@ const translations = {
     "beta.banner.btn": "Testçi Olmak İstiyorum →",
     "hero.stat.1": "Aktif Kategori",
     "hero.stat.2": "Platform Desteği",
-    "hero.pill": "Google Play'de Canlı • iOS TestFlight Beta",
+    "hero.pill": "Google Play & App Store'da Canlı",
     "apps.badge": "UYGULAMALARIMIZ",
     "apps.title": "Uygulamalarımız ve Oyunlarımız",
     "apps.subtitle": "Her biri özenle geliştirilmiş yüksek performanslı mobil ürünlerimiz, mağaza bağlantıları ve şeffaf gizlilik politikaları.",
@@ -34,15 +34,15 @@ const translations = {
     "apps.tab.utilities": "Araçlar",
     "apps.tab.lifestyle": "Yaşam Tarzı",
     "apps.tab.games": "Oyunlar",
-    "app.dialpad.tag": "Android • Kapalı Test",
+    "app.dialpad.tag": "Araçlar • Android",
     "app.dialpad.cat": "Araçlar",
     "app.dialpad.desc": "Hızlı T9 rehber arama, akıllı numara çevirici, özelleştirilebilir tuş takımı ve gelişmiş çağrı yönetimi sunan modern telefon ve rehber uygulaması.",
     "app.dialpad.f1": "Akıllı T9 Arama",
     "app.dialpad.f2": "Hızlı Arama",
     "app.dialpad.f3": "Tema Desteği",
     "app.dialpad.f4": "Android'e Özel",
-    "app.dialpad.beta_sub": "GOOGLE PLAY KAPALI TEST",
-    "app.dialpad.beta_main": "Testçi Ol / Beta'ya Katıl →",
+    "app.dialpad.beta_sub": "GOOGLE PLAY",
+    "app.dialpad.beta_main": "Google Play",
     "app.dialpad.details_sub": "ÖZEL SAYFA",
     "app.dialpad.details_main": "Uygulama Tanıtımı →",
     "app.dialpad.badge": "Sadece Android",
@@ -64,17 +64,19 @@ const translations = {
     "app.games.f4": "Çok Yakında!",
     "app.games.special_sub": "ÖZEL SAYFA",
     "app.games.special_main": "Tanıtım Sayfası →",
-    "app.games.beta_sub": "KAPALI BETA",
-    "app.games.beta_main": "Testçi Ol →",
+    "app.games.preview_sub": "GÖRSELLER",
+    "app.games.preview_main": "Ekran Görüntüleri →",
     "app.games.details_link": "Oyun Sayfası",
     "app.games.beta_link": "Kapalı Test",
     "app.games.badge": "Çok Yakında!",
     "app.badge.get_it_on": "GOOGLE PLAY",
+    "app.badge.app_store": "APP STORE",
     "app.btn.playstore": "Google Play",
     "app.btn.appstore": "App Store",
     "app.btn.soon": "Çok Yakında!",
     "app.link.details": "Uygulama Sayfası",
     "app.link.privacy": "Gizlilik Politikası",
+    "app.link.terms": "Hizmet Şartları",
     "about.badge": "HAKKIMIZDA",
     "about.title": "soltechin: Bağımsız Mobil Stüdyo",
     "about.p1": "soltechin, kullanıcı deneyimini merkeze alan bağımsız bir mobil uygulama ve oyun geliştirme stüdyosudur. Amacımız karmaşadan uzak, sade ve güvenilir mobil ürünler sunmaktır.",
@@ -95,15 +97,15 @@ const translations = {
     "reviews.cta.beta": "🧪 Kapalı Test Ekibine Katıl",
     "blog.badge": "DUYURULAR & HABERLER",
     "blog.title": "Stüdyodan Son Gelişmeler",
-    "blog.b1.date": "Ekim 2026 • Kapalı Test",
-    "blog.b1.title": "Dialpad T9 Plus v2.4 Kapalı Testte: Daha Hızlı T9 Algoritması",
-    "blog.b1.desc": "T9 arama algoritması optimize edildi, rehber arama deneyimi hızlandırıldı.",
-    "blog.b2.date": "Çok Yakında! • iOS & Apple",
-    "blog.b2.title": "Tespih & Tasbih: Zikir & Dhikr Çok Yakında Apple App Store'da!",
-    "blog.b2.desc": "Android'de yayında olan Tespih & Tasbih: Zikir & Dhikr uygulamamız, çok yakında iPhone ve iPad kullanıcıları için App Store'da yerini alacak. Apple TestFlight kapalı test sürecimize katılarak erken erişim sağlayabilirsiniz.",
+    "blog.b1.date": "Aralık 2026 • Yayında! Google Play",
+    "blog.b1.title": "Dialpad T9 Plus Resmi Olarak Google Play Store'da Yayında!",
+    "blog.b1.desc": "Kapalı test sürecini başarıyla tamamlayan Dialpad T9 Plus; hızlı T9 rehber arama, çift SIM yönetimi, yerleşik çağrı ekranı ve yerel spam engelleme özellikleriyle şimdi Google Play'de!",
+    "blog.b2.date": "Kasım 2026 • Yayında! iOS & Apple",
+    "blog.b2.title": "Tespih & Tasbih: Zikir & Dhikr Artık Apple App Store'da Yayında!",
+    "blog.b2.desc": "Google Play'in ardından Tespih & Tasbih: Zikir & Dhikr uygulamamız şimdi iPhone ve iPad kullanıcıları için resmi olarak App Store'da yayınlandı! Gerçekçi boncuk fiziği, sesler, kıble pusulası ve zikir sayacı ile hemen App Store'dan indirebilirsiniz.",
     "blog.b3.date": "Çok Yakında! • Oyun Stüdyosu",
-    "blog.b3.title": "Mina's Pixel Pets İçin Kapalı Beta Hazırlıkları Başladı!",
-    "blog.b3.desc": "Games kategorimizdeki sevimli sanal evcil hayvan bakım oyunumuz Mina's Pixel Pets çok yakında kapalı testte!",
+    "blog.b3.title": "Mina's Pixel Pets İçin Geliştirme Süreci Devam Ediyor!",
+    "blog.b3.desc": "Games kategorimizdeki sevimli sanal evcil hayvan bakım oyunumuz Mina's Pixel Pets geliştirme aşamasında; huzurlu retro piksel sanatı ve çevrimdışı oynanışıyla çok yakında Google Play ve App Store'da!",
     "faq.badge": "SIKÇA SORULAN SORULAR",
     "faq.title": "Merak Edilenler",
     "faq.q1": "Uygulamalarınızın Gizlilik Politikası sayfalarına nereden ulaşabilirim?",
@@ -116,9 +118,13 @@ const translations = {
     "contact.info.title": "İletişim Bilgileri",
     "contact.info.desc": "Her türlü soru, öneri veya geri bildiriminiz için bize dilediğiniz zaman yazabilirsiniz.",
     "contact.info.email": "E-posta / Destek",
+    "contact.info.response": "Genellikle 24–48 saat içinde yanıt verilir",
+    "contact.info.beta_cta": "Kapalı Beta başvuruları için doğrudan e-posta ile başvurabilirsiniz →",
     "contact.location.title": "Konum",
     "contact.location.val": "Alacaatlı, Ankara, Türkiye",
     "contact.social.title": "Sosyal Medya & Mağazalar",
+    "contact.form.title": "Bize Mesaj Gönderin",
+    "contact.form.subtitle": "Form yanıtlarınız güvenli altyapı üzerinden doğrudan soltechinapps@gmail.com adresimize ulaşır.",
     "contact.form.name": "Adınız Soyadınız",
     "contact.form.name_ph": "Örn: Caner Yılmaz",
     "contact.form.email": "E-posta Adresiniz",
@@ -141,51 +147,51 @@ const translations = {
     "footer.pages_info": "GitHub Pages için hazır • TR / EN • Koyu / Açık",
     "beta.breadcrumb": "Kapalı Test Başvurusu",
     "beta.badge": "GOOGLE PLAY KAPALI TEST & APPLE TESTFLIGHT",
-    "beta.title": "Testçi Olmak İstiyorum",
-    "beta.desc": "Aşağıdaki 3 adımı tamamlayarak test aşamasındaki mobil uygulama ve oyunlarımızın kapalı test ekibine katılabilirsiniz. Başvurunuz doğrudan geliştirici e-postamıza iletilir ve davet linkiniz gönderilir.",
-    "beta.s1.title": "Testçi Olmak İstediğiniz Platformu Seçin",
-    "beta.s1.desc": "Seçiminize göre 3. adımda ilgili mağazanın zorunlu alanları açılacaktır.",
-    "beta.s1.android_title": "Android",
-    "beta.s1.android_sub": "Google Play Kapalı Test Programı",
-    "beta.s1.ios_title": "iOS",
-    "beta.s1.ios_sub": "iPhone ve iPad için Apple TestFlight Erken Erişim",
-    "beta.s1.both_title": "Android & iOS",
-    "beta.s1.both_sub": "Hem Android hem iOS cihazım var, her iki platformda da test edebilirim.",
-    "beta.s2.title": "Test Etmek İstediğiniz Uygulamaları Seçin",
-    "beta.s2.desc": "Birden fazla uygulama veya oyun seçebilirsiniz. En az 1 seçim gereklidir.",
+    "beta.title": "Kapalı Test Katılımı",
+    "beta.desc": "Geliştirme aşamasındaki mobil uygulama ve oyunlarımızı ilk siz deneyin! Kapalı test ekibimize katılmak için e-posta yoluyla kolayca başvurabilirsiniz.",
+    "beta.card.title": "E-posta ile Kolay Başvuru",
+    "beta.card.desc": "Test davetiyenizi gönderebilmemiz için Google Play veya Apple ID hesabınızın bağlı olduğu e-posta adresinizden bize yazmanız yeterlidir.",
+    "beta.card.email_label": "Resmi Başvuru E-posta Adresi:",
+    "beta.btn.mailto": "✉️ E-posta Uygulamanızla Başvurun",
+    "beta.btn.copy": "📋 E-postayı Kopyala",
+    "beta.copied": "Kopyalandı! ✅",
+    "beta.info.title": "E-postanızda Belirtmeniz Gerekenler:",
+    "beta.info.item1": "Test etmek istediğiniz uygulama (Dialpad T9 Plus veya Tespih & Tasbih)",
+    "beta.minaspets_note": "Bu oyunumuz şu an aktif geliştirme aşamasında olup kapalı test sürecinde değildir. Test süreci başladığında sitemizden ve sosyal medya hesaplarımızdan duyurulacaktır.",
+    "beta.info.item2": "Platformunuz (Android için Google Play e-postanız / iOS için Apple ID e-postanız)",
+    "beta.info.item3": "Cihaz modeliniz (Örn: Samsung Galaxy S23, iPhone 14 Pro vb.)",
+    "beta.info.item4": "Android için Google Play 14 günlük test kuralına katılım onayı",
+    "beta.android_rule.title": "Google Play 14 Günlük Test Kuralı:",
+    "beta.android_rule.desc": "Google Play politikaları gereğince, davet linkini kabul ettikten sonra test sürümünü indirip en az 14 gün boyunca cihazınızda yüklü tutmanız gerekmektedir.",
+    "beta.active_apps.title": "Şu Anda Test Aşamasında Olan Projelerimiz",
+    "beta.active_apps.desc": "Aşağıdaki projelerimizden dilediğinizi e-postanızda belirterek test grubuna dahil olabilirsiniz:",
     "beta.app1.tag": "Oyunlar • Öncelikli Test",
     "beta.app1.name": "Mina's Pixel Pets",
     "beta.app1.desc": "Çok yakında çıkacak sanal evcil hayvan bakım oyunumuzun kapalı test süreci.",
-    "beta.app2.tag": "Araçlar • Sadece Android",
+    "beta.app2.tag": "Araçlar • Erken Erişim",
     "beta.app2.name": "Dialpad T9 Plus",
-    "beta.app2.desc": "Akıllı T9 arama motoru ve rehber yönetiminin 14 günlük Google Play kapalı testi.",
+    "beta.app2.desc": "Google Play'de yayında! Yeni gelecek sürüm özelliklerinin erken erişim testi.",
     "beta.app3.tag": "Yaşam Tarzı • Erken Erişim",
     "beta.app3.name": "Tespih & Tasbih: Zikir & Dhikr",
     "beta.app3.desc": "iOS TestFlight ve yeni sürüm özelliklerinin kapalı testi.",
-    "beta.app.error": "⚠️ Lütfen test etmek istediğiniz en az bir uygulama seçin.",
-    "beta.s3.title": "Platforma Özel Zorunlu Testçi Bilgileri",
-    "beta.s3.desc": "Test davetiyesi gönderebilmemiz için gereklidir.",
-    "beta.android.header": "Google Play Kapalı Test Zorunlu Bilgileri",
-    "beta.android.email_label": "Google Play Store'da Oturum Açtığınız Gmail / Google E-postası *",
-    "beta.android.email_ph": "ornek@gmail.com",
-    "beta.android.email_hint": "⚠️ Çok Önemli: Google Play kapalı test davet linkinin açılabilmesi için telefonunuzdaki Google Play Store uygulamasında aktif olan e-posta adresinizi yazmalısınız.",
-    "beta.android.device_label": "Android Telefon / Tablet Modeliniz *",
-    "beta.android.device_ph": "Örn: Samsung Galaxy S23, Xiaomi Redmi Note 12",
-    "beta.android.rule": "Google Play 14 Gün Kuralı Onayı: Google Play politikası gereği kapalı test davetini kabul ettikten sonra uygulamayı indirip 14 gün boyunca cihazımdan silmeyeceğimi onaylıyorum.",
-    "beta.ios.header": "Apple TestFlight Zorunlu Bilgileri",
-    "beta.ios.name_label": "Adınız ve Soyadınız *",
-    "beta.ios.name_ph": "Örn: Caner Yılmaz",
-    "beta.ios.email_label": "Apple ID / TestFlight E-posta Adresiniz *",
-    "beta.ios.email_ph": "appleid@icloud.com",
-    "beta.ios.email_hint": "Apple TestFlight davet kodu bu e-posta adresinize gönderilecektir.",
-    "beta.ios.device_label": "iPhone / iPad Cihaz Modeliniz *",
-    "beta.ios.device_ph": "Örn: iPhone 14 Pro",
-    "beta.opt.contact_label": "Ek İletişim Notu — WhatsApp, Telegram veya Notunuz",
-    "beta.opt.contact_ph": "WhatsApp, Telegram veya Notunuz",
-    "beta.btn.submit": "Başvuruyu Gönder ve Test Ekibine Katıl",
-    "beta.btn.sending": "Gönderiliyor...",
-    "beta.success.title": "Kapalı Test Başvurunuz Başarıyla Alındı!",
-    "beta.success.desc": "Bilgileriniz geliştirici e-postasına iletildi. E-posta adresiniz kapalı test listesine eklendikten sonra indirme linkiniz gönderilecektir.",
+    "beta.app.btn_apply": "Bu Projeyi Test Et →",
+    "beta.kvkk_box.title": "KVKK & Veri Güvenliği Bilgilendirmesi",
+    "beta.kvkk_box.desc": "E-posta yoluyla ilettiğiniz bilgiler, yalnızca 6698 sayılı KVKK m. 5/2-c ve m. 5/2-f hükümleri kapsamında Google Play Console ve/veya Apple TestFlight sistemlerinde kapalı test davetiyesi oluşturmak ve test sürecini koordine etmek amacıyla işlenir. Bilgileriniz ticari veya pazarlama amaçlarıyla kullanılmaz ve üçüncü şahıslara kesinlikle aktarılmaz. Detaylı bilgi için",
+    "beta.kvkk_box.link": "KVKK Aydınlatma Metnimizi",
+    "beta.kvkk_box.suffix": "inceleyebilirsiniz.",
+    "cookie.badge": "ÇEREZ BİLDİRİMİ",
+    "cookie.title": "Çerez ve Gizlilik Tercihleri",
+    "cookie.desc": "Sitemizde tema ve dil tercihlerinizi hatırlamak için zorunlu yerel depolama ile yalnızca açık rızanız halinde anonim ziyaretçi istatistikleri (Google Tag Manager / Google Analytics) kullanılmaktadır. Reklam veya hedefleme çerezi kullanılmaz.",
+    "cookie.btn_accept": "Tümünü Kabul Et",
+    "cookie.btn_essential": "Yalnızca Zorunlular",
+    "cookie.link_policy": "KVKK & Çerez Politikası →",
+    "footer.legal.kvkk": "KVKK Aydınlatma Metni",
+    "footer.legal.imprint": "Yasal Künye & Uyar-Kaldır",
+    "footer.legal.cookies": "Çerez Tercihleri",
+    "contact.kvkk_note": "Mesajınızı göndererek, kişisel verilerinizin KVKK Aydınlatma Metni kapsamında incelenmesi ve yanıtlanması amacıyla işlenmesini kabul etmiş olursunuz.",
+    "contact.form.consent": "KVKK Aydınlatma Metni'ni okudum. İletişim formunu göndermekle, formdaki bilgilerimin talebimi yanıtlamak amacıyla teknik form sağlayıcısı (FormSubmit.co) aracılığıyla yurtdışı sunucular üzerinden işlenmesine ve aktarılmasına açık rıza veriyorum.",
+    "beta.kvkk_note": "Başvurunuzu göndererek, sağladığınız testçi bilgilerinizin KVKK Aydınlatma Metni kapsamında kapalı test süreçleri için işlenmesini onaylamış olursunuz.",
+    "beta.form.consent": "KVKK Aydınlatma Metni'ni okudum. Sağladığım testçi bilgilerimin Google Play Console ve/veya Apple TestFlight sistemlerine kaydedilerek kapalı test davetiyesi gönderilmesi amacıyla işlenmesini ve yurtdışı uygulama mağazası sunucularına aktarılmasını onaylıyorum.",
     "theme.light": "Açık",
     "theme.dark": "Koyu"
 },
@@ -211,7 +217,7 @@ const translations = {
     "beta.banner.btn": "Become a Beta Tester →",
     "hero.stat.1": "Core Categories",
     "hero.stat.2": "Store Platforms",
-    "hero.pill": "Live on Google Play • iOS TestFlight Beta",
+    "hero.pill": "Live on Google Play & App Store",
     "apps.badge": "OUR PORTFOLIO",
     "apps.title": "Featured Apps & Games",
     "apps.subtitle": "High-performance mobile products with direct store links, dedicated pages, and transparent privacy policies.",
@@ -219,15 +225,15 @@ const translations = {
     "apps.tab.utilities": "Utilities",
     "apps.tab.lifestyle": "Lifestyle",
     "apps.tab.games": "Games",
-    "app.dialpad.tag": "Android • Closed Beta",
+    "app.dialpad.tag": "Utilities • Android",
     "app.dialpad.cat": "Utilities",
     "app.dialpad.desc": "Modern phone dialer and smart contact manager featuring fast T9 predictive search, customizable keypad themes, and seamless call management.",
     "app.dialpad.f1": "Smart T9 Search",
     "app.dialpad.f2": "Speed Dial",
     "app.dialpad.f3": "Custom Themes",
     "app.dialpad.f4": "Android Exclusive",
-    "app.dialpad.beta_sub": "GOOGLE PLAY CLOSED BETA",
-    "app.dialpad.beta_main": "Join Beta / Test Now →",
+    "app.dialpad.beta_sub": "GET IT ON",
+    "app.dialpad.beta_main": "Google Play",
     "app.dialpad.details_sub": "DEDICATED PAGE",
     "app.dialpad.details_main": "App Details & Preview →",
     "app.dialpad.badge": "Android Only",
@@ -249,17 +255,19 @@ const translations = {
     "app.games.f4": "Coming Soon!",
     "app.games.special_sub": "SPECIAL PAGE",
     "app.games.special_main": "Coming Soon Page →",
-    "app.games.beta_sub": "CLOSED BETA",
-    "app.games.beta_main": "Join Beta →",
+    "app.games.preview_sub": "PREVIEW",
+    "app.games.preview_main": "Screenshots →",
     "app.games.details_link": "Game Page",
     "app.games.beta_link": "Closed Beta",
     "app.games.badge": "Coming Soon!",
     "app.badge.get_it_on": "GET IT ON",
+    "app.badge.app_store": "DOWNLOAD ON THE",
     "app.btn.playstore": "Google Play",
     "app.btn.appstore": "App Store",
     "app.btn.soon": "Coming Soon!",
     "app.link.details": "App Page",
     "app.link.privacy": "Privacy Policy",
+    "app.link.terms": "Terms of Service",
     "about.badge": "ABOUT US",
     "about.title": "soltechin: Independent Mobile Studio",
     "about.p1": "soltechin is an independent mobile app and game development studio focused on user experience. We build simple, reliable, and distraction-free mobile products.",
@@ -280,15 +288,15 @@ const translations = {
     "reviews.cta.beta": "🧪 Join Closed Beta Team",
     "blog.badge": "NEWS & UPDATES",
     "blog.title": "Latest from Our Studio",
-    "blog.b1.date": "Oct 2026 • Closed Beta",
-    "blog.b1.title": "Dialpad T9 Plus v2.4 in Closed Beta: Faster T9 Indexing Engine",
-    "blog.b1.desc": "T9 search algorithm optimized for faster contacts lookup and smooth performance.",
-    "blog.b2.date": "Coming Soon! • iOS & Apple",
-    "blog.b2.title": "Tespih & Tasbih: Zikir & Dhikr Coming Soon to the Apple App Store!",
-    "blog.b2.desc": "Following its release on Android, Tespih & Tasbih: Zikir & Dhikr will soon be available for iPhone and iPad users on the App Store. Join our Apple TestFlight closed beta for early access.",
+    "blog.b1.date": "Dec 2026 • Live on Google Play!",
+    "blog.b1.title": "Dialpad T9 Plus is Now Officially Live on Google Play Store!",
+    "blog.b1.desc": "Following a successful closed beta, Dialpad T9 Plus is now available on Google Play with instant T9 contact search, Dual SIM routing, built-in call screens, and local spam protection!",
+    "blog.b2.date": "November 2026 • Live! iOS & Apple",
+    "blog.b2.title": "Tespih & Tasbih: Zikir & Dhikr is Now Live on the Apple App Store!",
+    "blog.b2.desc": "Following its release on Google Play, Tespih & Tasbih: Zikir & Dhikr is now officially available for iPhone and iPad on the App Store! Download now to experience realistic tasbih physics, soothing sound effects, Qibla compass, and daily dhikr tracking.",
     "blog.b3.date": "Coming Soon! • Game Studio",
-    "blog.b3.title": "Closed Beta Preparations Underway for Mina's Pixel Pets!",
-    "blog.b3.desc": "Our upcoming offline virtual pet-care game Mina's Pixel Pets is getting ready for Google Play and App Store closed testing!",
+    "blog.b3.title": "Development Underway for Mina's Pixel Pets!",
+    "blog.b3.desc": "Our upcoming offline virtual pet-care game Mina's Pixel Pets is currently in active development, featuring cozy retro pixel art for Google Play and App Store!",
     "faq.badge": "FREQUENTLY ASKED QUESTIONS",
     "faq.title": "Common Questions",
     "faq.q1": "Where can I find the Privacy Policy for your applications?",
@@ -301,9 +309,13 @@ const translations = {
     "contact.info.title": "Contact Information",
     "contact.info.desc": "Reach out for feedback, inquiries, or support anytime.",
     "contact.info.email": "Email / Support",
+    "contact.info.response": "Typically responds within 24–48 hours",
+    "contact.info.beta_cta": "Looking for Closed Beta? Apply directly via email →",
     "contact.location.title": "Location",
-    "contact.location.val": "Alacaatli, Ankara, Turkey",
+    "contact.location.val": "Alacaatli, Ankara, Türkiye",
     "contact.social.title": "Social Media & Stores",
+    "contact.form.title": "Send Us a Message",
+    "contact.form.subtitle": "Messages are delivered directly to soltechinapps@gmail.com via our secure form relay.",
     "contact.form.name": "Your Name",
     "contact.form.name_ph": "e.g., Alex Johnson",
     "contact.form.email": "Email Address",
@@ -327,50 +339,50 @@ const translations = {
     "beta.breadcrumb": "Closed Beta Application",
     "beta.badge": "GOOGLE PLAY CLOSED TESTING & APPLE TESTFLIGHT",
     "beta.title": "Join Closed Beta",
-    "beta.desc": "Complete the 3 quick steps below to join our closed testing community for upcoming mobile apps and games. Your request will be sent directly to our developer inbox.",
-    "beta.s1.title": "Select Target Platform",
-    "beta.s1.desc": "Store-specific required fields will dynamically adjust in Step 3 based on your choice.",
-    "beta.s1.android_title": "Android",
-    "beta.s1.android_sub": "Google Play Closed Testing Track",
-    "beta.s1.ios_title": "iOS",
-    "beta.s1.ios_sub": "Apple TestFlight Early Access for iPhone & iPad",
-    "beta.s1.both_title": "Android & iOS",
-    "beta.s1.both_sub": "I have both devices and can test on both operating systems.",
-    "beta.s2.title": "Select Apps You Want to Test",
-    "beta.s2.desc": "Select one or multiple upcoming apps or games. At least 1 is required.",
+    "beta.desc": "Be the first to experience our upcoming mobile apps and games! You can easily apply to join our closed testing community via email.",
+    "beta.card.title": "Quick Application via Email",
+    "beta.card.desc": "To receive your testing invitation, simply reach out to us using the email associated with your Google Play or Apple ID account.",
+    "beta.card.email_label": "Official Application Email:",
+    "beta.btn.mailto": "✉️ Apply via Email Client",
+    "beta.btn.copy": "📋 Copy Email Address",
+    "beta.copied": "Copied! ✅",
+    "beta.info.title": "What to Include in Your Email:",
+    "beta.info.item1": "App you wish to test (Dialpad T9 Plus or Tespih & Tasbih)",
+    "beta.minaspets_note": "This game is currently in active development and is not yet in closed beta. Testing will be announced upon completion of the development phase.",
+    "beta.info.item2": "Target platform (Google Play email for Android / Apple ID email for iOS)",
+    "beta.info.item3": "Device model (e.g., Samsung Galaxy S23, iPhone 14 Pro etc.)",
+    "beta.info.item4": "Confirmation for Google Play 14-day continuous testing commitment (Android only)",
+    "beta.android_rule.title": "Google Play 14-Day Testing Rule:",
+    "beta.android_rule.desc": "Under Google Play developer policies, testers must download the build and keep it installed on their device for at least 14 consecutive days.",
+    "beta.active_apps.title": "Projects Currently in Closed Beta",
+    "beta.active_apps.desc": "Mention any of the projects below in your application email to join the testing track:",
     "beta.app1.tag": "Games • Priority Testing",
     "beta.app1.name": "Mina's Pixel Pets",
     "beta.app1.desc": "Closed beta testing track for our upcoming cozy virtual pet-care game.",
-    "beta.app2.tag": "Utilities • Android Only",
+    "beta.app2.tag": "Utilities • Early Access",
     "beta.app2.name": "Dialpad T9 Plus",
-    "beta.app2.desc": "14-day Google Play closed test for our smart T9 contact dialer & organizer.",
+    "beta.app2.desc": "Live on Google Play! Early access testing track for upcoming dialer features.",
     "beta.app3.tag": "Lifestyle • Early Access",
     "beta.app3.name": "Tespih & Tasbih: Zikir & Dhikr",
     "beta.app3.desc": "Apple TestFlight testing for new features and cloud synchronization.",
-    "beta.app.error": "⚠️ Please select at least one application to test.",
-    "beta.s3.title": "Platform-Specific Required Tester Info",
-    "beta.s3.desc": "Required so we can send your testing invitations.",
-    "beta.android.header": "Google Play Closed Testing Required Info",
-    "beta.android.email_label": "Gmail / Google Account Active on your Play Store *",
-    "beta.android.email_ph": "example@gmail.com",
-    "beta.android.email_hint": "⚠️ Important: You must provide the Google email currently active in your device's Google Play Store app so the closed test invite link works.",
-    "beta.android.device_label": "Android Phone / Tablet Model & Android OS Version *",
-    "beta.android.device_ph": "e.g., Samsung Galaxy S23, Pixel 8",
-    "beta.android.rule": "Google Play 14-Day Commitment: Per Google Play policies, I commit to installing the test build and keeping it on my device for at least 14 continuous days.",
-    "beta.ios.header": "Apple TestFlight Required Info",
-    "beta.ios.name_label": "First & Last Name *",
-    "beta.ios.name_ph": "e.g., Alex Johnson",
-    "beta.ios.email_label": "Apple ID / TestFlight Email Address *",
-    "beta.ios.email_ph": "appleid@icloud.com",
-    "beta.ios.email_hint": "Your TestFlight invite redemption code will be emailed here.",
-    "beta.ios.device_label": "iPhone / iPad Model & iOS Version *",
-    "beta.ios.device_ph": "e.g., iPhone 15 Pro",
-    "beta.opt.contact_label": "Additional Contact Note — WhatsApp, Telegram or Note",
-    "beta.opt.contact_ph": "WhatsApp, Telegram or Note",
-    "beta.btn.submit": "Submit Application & Join Beta Team",
-    "beta.btn.sending": "Sending...",
-    "beta.success.title": "Closed Beta Application Received!",
-    "beta.success.desc": "Your details were sent to our developer inbox. Once your email is enrolled in the beta track, you will receive an invitation email with download instructions.",
+    "beta.app.btn_apply": "Test This App →",
+    "beta.kvkk_box.title": "KVKK & Privacy Notice",
+    "beta.kvkk_box.desc": "Information provided via email is processed solely under Turkish Data Protection Law (KVKK art. 5/2-c and 5/2-f) to enroll your email into Google Play Console and/or Apple TestFlight to deliver beta invitations. Your data is never used for commercial or marketing purposes and is never shared with third parties. For details, please review our",
+    "beta.kvkk_box.link": "KVKK Clarification Text",
+    "beta.kvkk_box.suffix": ".",
+    "cookie.badge": "COOKIE NOTICE",
+    "cookie.title": "Cookie & Privacy Preferences",
+    "cookie.desc": "We use essential local storage to remember your theme and language preferences, and only with your explicit consent, anonymous visitor statistics via Google Tag Manager / Google Analytics. No advertising or retargeting cookies are used.",
+    "cookie.btn_accept": "Accept All",
+    "cookie.btn_essential": "Essential Only",
+    "cookie.link_policy": "KVKK & Cookie Policy →",
+    "footer.legal.kvkk": "KVKK Clarification Text",
+    "footer.legal.imprint": "Legal Imprint & Notice-Takedown",
+    "footer.legal.cookies": "Cookie Preferences",
+    "contact.kvkk_note": "By sending your message, you acknowledge that your personal data will be processed in accordance with our KVKK Clarification Text to respond to your inquiry.",
+    "contact.form.consent": "I have read the KVKK Clarification Text. By submitting this contact form, I explicitly consent to the processing and cross-border transfer of my form details via our form relay provider (FormSubmit.co) solely to answer my inquiry.",
+    "beta.kvkk_note": "By submitting your tester application, you confirm that your provided information will be processed under our KVKK Clarification Text for closed testing purposes.",
+    "beta.form.consent": "I have read the KVKK Clarification Text. I consent to the enrollment of my testing credentials into Google Play Console and/or Apple TestFlight to receive beta invitations and the requisite cross-border data transfer to app store servers.",
     "theme.light": "Light",
     "theme.dark": "Dark"
 }
@@ -475,7 +487,29 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Update document title dynamically based on route and language
     const path = window.location.pathname.toLowerCase();
-    if (path.includes("beta-test")) {
+    if (path.includes("terms")) {
+      if (path.includes("dialpad")) {
+        document.title = lang === "tr"
+          ? "Dialpad T9 Plus — Hizmet Şartları | soltechin"
+          : "Dialpad T9 Plus — Terms of Service | soltechin";
+      } else if (path.includes("tespih")) {
+        document.title = lang === "tr"
+          ? "Tespih & Tasbih: Zikir & Dhikr — Hizmet Şartları | soltechin"
+          : "Tespih & Tasbih: Zikir & Dhikr — Terms of Service | soltechin";
+      } else {
+        document.title = lang === "tr"
+          ? "Hizmet Şartları Belgeleri | soltechin"
+          : "Terms of Service Documents | soltechin";
+      }
+    } else if (path.includes("kvkk")) {
+      document.title = lang === "tr"
+        ? "KVKK Aydınlatma Metni & Çerez Politikası — soltechin"
+        : "KVKK Clarification Text & Cookie Policy — soltechin";
+    } else if (path.includes("kunye")) {
+      document.title = lang === "tr"
+        ? "Yasal Künye & Uyar-Kaldır Bildirimi — soltechin"
+        : "Legal Imprint & Notice-and-Takedown — soltechin";
+    } else if (path.includes("beta-test")) {
       document.title = lang === "tr" 
         ? "Kapalı Test Katılımcı Başvurusu — soltechin" 
         : "Closed Beta Tester Application — soltechin";
@@ -562,7 +596,7 @@ document.addEventListener("DOMContentLoaded", () => {
       e.preventDefault();
       const lang = localStorage.getItem("soltechin_lang") || "tr";
       const submitBtn = contactForm.querySelector("button[type='submit']");
-      const originalText = submitBtn ? submitBtn.textContent : "";
+      const originalHTML = submitBtn ? submitBtn.innerHTML : "";
 
       if (submitBtn) {
         submitBtn.disabled = true;
@@ -577,7 +611,11 @@ document.addEventListener("DOMContentLoaded", () => {
       inputs.forEach((input) => {
         if (input.name || input.placeholder) {
           const key = input.getAttribute("name") || input.getAttribute("placeholder") || "field";
-          payload[key] = input.value;
+          if (input.type === "checkbox") {
+            payload[key] = input.checked ? "Onaylandı (Açık Rıza)" : "Onaylanmadı";
+          } else {
+            payload[key] = input.value;
+          }
         }
       });
 
@@ -596,7 +634,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       if (submitBtn) {
         submitBtn.disabled = false;
-        submitBtn.textContent = originalText;
+        submitBtn.innerHTML = originalHTML;
       }
 
       formFeedback.textContent = translations[lang]["contact.form.success"];
@@ -604,4 +642,144 @@ document.addEventListener("DOMContentLoaded", () => {
       contactForm.reset();
     });
   }
+
+  // 7. Cookie Banner & Privacy Preferences Management
+  function updateAnalyticsConsent(granted) {
+    if (typeof window.gtag === "function") {
+      window.gtag("consent", "update", {
+        ad_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+        analytics_storage: granted ? "granted" : "denied"
+      });
+    }
+  }
+
+  function getCookiePolicyUrl() {
+    const p = window.location.pathname.toLowerCase();
+    if (
+      p.includes("/apps/") ||
+      p.includes("/terms/dialpad") ||
+      p.includes("/terms/tespih") ||
+      p.includes("/privacy-policies/dialt9plus")
+    ) {
+      return "../../kvkk/index.html#cerez-politikasi";
+    } else if (
+      p.includes("/terms/") ||
+      p.includes("/kvkk/") ||
+      p.includes("/kunye/") ||
+      p.includes("/privacy-policies")
+    ) {
+      return "../kvkk/index.html#cerez-politikasi";
+    }
+    return "kvkk/index.html#cerez-politikasi";
+  }
+
+  function initCookieBanner() {
+    let banner = document.getElementById("cookieBanner");
+    const currentLang = localStorage.getItem("soltechin_lang") || "tr";
+    const dict = translations[currentLang] || translations.tr;
+    const policyUrl = getCookiePolicyUrl();
+
+    if (!banner) {
+      banner = document.createElement("div");
+      banner.id = "cookieBanner";
+      banner.className = "cookie-banner";
+      banner.setAttribute("role", "dialog");
+      banner.setAttribute("aria-live", "polite");
+      banner.setAttribute("aria-label", "Çerez ve Gizlilik Bildirimi");
+      banner.innerHTML = `
+        <div class="cookie-banner-inner">
+          <div class="cookie-banner-header">
+            <div class="cookie-badge-pill">
+              <span class="cookie-icon">🍪</span>
+              <span class="cookie-badge-text" data-i18n="cookie.badge">${dict["cookie.badge"] || "ÇEREZ BİLDİRİMİ"}</span>
+            </div>
+            <button type="button" class="cookie-close-btn" id="cookieDismiss" aria-label="Kapat">✕</button>
+          </div>
+          <h4 class="cookie-banner-title" data-i18n="cookie.title">${dict["cookie.title"] || "Çerez ve Gizlilik Tercihleri"}</h4>
+          <p class="cookie-banner-desc" data-i18n="cookie.desc">
+            ${dict["cookie.desc"] || "Sitemizde kullanıcı deneyiminizi geliştirmek, tema ve dil tercihlerinizi hatırlamak amacıyla zorunlu ve işlevsel yerel depolama/çerezler kullanıyoruz. Detaylı bilgi için KVKK Aydınlatma Metni ve Çerez Politikamızı inceleyebilirsiniz."}
+          </p>
+          <div class="cookie-banner-actions">
+            <button type="button" class="btn btn-primary btn-sm cookie-btn-accept" id="cookieAcceptAll" data-i18n="cookie.btn_accept">
+              ${dict["cookie.btn_accept"] || "Tümünü Kabul Et"}
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm cookie-btn-essential" id="cookieAcceptEssential" data-i18n="cookie.btn_essential">
+              ${dict["cookie.btn_essential"] || "Yalnızca Zorunlular"}
+            </button>
+            <a href="${policyUrl}" class="cookie-policy-link" id="cookiePolicyLink" data-i18n="cookie.link_policy">
+              ${dict["cookie.link_policy"] || "KVKK & Çerez Politikası →"}
+            </a>
+          </div>
+        </div>
+      `;
+      document.body.appendChild(banner);
+    }
+
+    const consent = localStorage.getItem("soltechin_cookie_consent");
+
+    function showBanner() {
+      banner.style.display = "block";
+      setTimeout(() => {
+        banner.classList.add("visible");
+      }, 50);
+    }
+
+    function hideBanner() {
+      banner.classList.remove("visible");
+      setTimeout(() => {
+        banner.style.display = "none";
+      }, 350);
+    }
+
+    // Auto show if not previously decided
+    if (!consent) {
+      setTimeout(showBanner, 700);
+    }
+
+    const btnAcceptAll = document.getElementById("cookieAcceptAll");
+    if (btnAcceptAll) {
+      btnAcceptAll.addEventListener("click", () => {
+        localStorage.setItem("soltechin_cookie_consent", "all");
+        updateAnalyticsConsent(true);
+        hideBanner();
+      });
+    }
+
+    const btnAcceptEssential = document.getElementById("cookieAcceptEssential");
+    if (btnAcceptEssential) {
+      btnAcceptEssential.addEventListener("click", () => {
+        localStorage.setItem("soltechin_cookie_consent", "essential");
+        updateAnalyticsConsent(false);
+        hideBanner();
+      });
+    }
+
+    const btnDismiss = document.getElementById("cookieDismiss");
+    if (btnDismiss) {
+      btnDismiss.addEventListener("click", () => {
+        if (!localStorage.getItem("soltechin_cookie_consent")) {
+          localStorage.setItem("soltechin_cookie_consent", "essential");
+          updateAnalyticsConsent(false);
+        }
+        hideBanner();
+      });
+    }
+
+    // Connect open cookie settings triggers across pages
+    document.querySelectorAll("#openCookieSettings, [data-open-cookie-settings]").forEach((trigger) => {
+      trigger.addEventListener("click", (e) => {
+        e.preventDefault();
+        showBanner();
+      });
+    });
+
+    window.soltechinCookieBanner = {
+      open: showBanner,
+      close: hideBanner
+    };
+  }
+
+  initCookieBanner();
 });

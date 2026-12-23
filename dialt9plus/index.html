@@ -71,8 +71,8 @@
         <span data-lang-block="en" style="display: none;">Dialpad T9 Plus — Privacy Policy</span>
       </h1>
       <p style="color: var(--text-secondary);">
-        <span data-lang-block="tr">Son Güncelleme: 14 Ekim 2026</span>
-        <span data-lang-block="en" style="display: none;">Last Updated: October 14, 2026</span>
+        <span data-lang-block="tr">Son Güncelleme: 23 Aralık 2026</span>
+        <span data-lang-block="en" style="display: none;">Last Updated: December 23, 2026</span>
       </p>
     </div>
   </div>
@@ -81,46 +81,54 @@
     <div class="legal-card">
       <!-- TÜRKÇE BÖLÜM -->
       <div data-lang-block="tr" id="tr" class="legal-section">
-        <p><strong>DialT9plus</strong> ("Uygulama") olarak gizliliğinize son derece önem veriyoruz. Bu Gizlilik Politikası, uygulamamızın hangi izinleri kullandığını, kişisel verilerinizin nasıl işlendiğini ve nasıl korunduğunu açıklamaktadır.</p>
+        <p><strong>Dialpad T9 Plus / Dial-T9-Plus</strong> (<code>com.soltechin.dialt9plus</code>, "Uygulama") olarak gizliliğinize en üst düzeyde önem veriyoruz. Bu Gizlilik Politikası, uygulamamızın hangi sistem izinlerini kullandığını, kişisel verilerinizin cihaz içinde nasıl işlendiğini ve nasıl korunduğunu şeffaf biçimde açıklamaktadır.</p>
 
-        <h2>1. Temel İşlevsellik ve Hassas İzinler</h2>
-        <p>DialT9plus, gelişmiş bir telefon çevirici (dialer), hızlı T9 arama ve rehber yönetim uygulamasıdır. Bu temel özelliklerin sunulabilmesi için aşağıdaki sistem izinleri talep edilir:</p>
+        <h2>1. Temel İşlevsellik ve Hassas Sistem İzinleri</h2>
+        <p>Uygulama; varsayılan telefon işleyicisi (Default Phone Handler), hızlı T9 rehber arama, çağrı ekranı ve yerel spam engelleme uygulamasıdır. Bu temel telefon işlevlerinin sunulabilmesi için aşağıdaki izinler yalnızca cihaz içinde kullanılmak üzere talep edilir:</p>
 
         <h3 style="margin-top: 16px; margin-bottom: 6px;">a. Arama Kayıtları (READ_CALL_LOG &amp; WRITE_CALL_LOG)</h3>
-        <p>Gelen, giden ve cevapsız çağrılarınızı arama geçmişi ekranında göstermek, kişilere göre gruplamak ve geçmişten doğrudan geri arama başlatabilmeniz için arama kaydı izinleri kullanılır.</p>
-        <p><strong>Önemli:</strong> Çağrı geçmişi verileriniz <strong>yerel olarak cihazınızda işlenir</strong>. Arama kayıtlarınız hiçbir uzak sunucuya aktarılmaz, toplanmaz veya üçüncü taraflarla paylaşılmaz.</p>
+        <p>Gelen, giden ve cevapsız çağrılarınızı Son Aramalar sekmesinde göstermek, kişilere göre gruplamak, geçmişten tek dokunuşla geri arama başlatmak ve talebiniz doğrultusunda çağrı kayıtlarını temizleyebilmek için kullanılır.</p>
+        <p><strong>Önemli:</strong> Çağrı geçmişi verileriniz <strong>%100 yerel olarak cihazınızda işlenir</strong>. Arama kayıtlarınız hiçbir uzak sunucuya yüklenmez, toplanmaz veya üçüncü taraflarla paylaşılmaz.</p>
 
         <h3 style="margin-top: 16px; margin-bottom: 6px;">b. Rehber Erişimi (READ_CONTACTS &amp; WRITE_CONTACTS)</h3>
-        <p>T9 akıllı tuş takımı ile rehberinizdeki isimleri ve numaraları anında filtrelemek, arayan kişileri rehber bilgileriyle eşleştirmek ve yeni kişi ekleyebilmeniz için rehber izni istenir.</p>
+        <p>T9 akıllı tuş takımı ile rehberinizdeki isimleri, şirket bilgilerini ve numaraları anında filtrelemek, gelen aramalarda arayan kişiyi göstermek ve isteğinizle yeni kişi ekleyip düzenleyebilmek için kullanılır.</p>
         <p><strong>Önemli:</strong> Rehber verileriniz yalnızca cihazınız üzerinde okunur ve önbelleğe alınır. Kişi listeniz hiçbir şekilde internet üzerinden dışarı aktarılmaz veya satılmaz.</p>
 
-        <h3 style="margin-top: 16px; margin-bottom: 6px;">c. Telefon Durumu ve Doğrudan Arama (CALL_PHONE &amp; READ_PHONE_STATE)</h3>
-        <p>Tuş takımından doğrudan telefon araması başlatmak, Çift SIM (Dual SIM) kart tercihlerini yönetmek ve çağrı bağlandığında veya sonlandığında dokunsal geri bildirim (titreşim) sağlamak amacıyla kullanılır.</p>
+        <h3 style="margin-top: 16px; margin-bottom: 6px;">c. Varsayılan Telefon Rolü, Çağrı Yönetimi ve Yerel Spam Engelleme (ROLE_DIALER, CALL_PHONE, READ_PHONE_STATE, InCallService &amp; CallScreeningService)</h3>
+        <p>Tuş takımından doğrudan arama başlatmak, Çift SIM (Dual SIM) hat yönlendirmesini yönetmek, yerleşik gelen arama / görüşme içi çağrı ekranlarını çalıştırmak ve kara listenize (blocklist) eklediğiniz istenmeyen numaraları tamamen cihaz içinde çevrimdışı olarak engellemek amacıyla kullanılır.</p>
 
-        <h2>2. Veri Güvenliği ve Yerel Yedekleme</h2>
+        <h3 style="margin-top: 16px; margin-bottom: 6px;">d. İsteğe Bağlı Hızlı Yanıt SMS Gönderimi (SEND_SMS)</h3>
+        <p>Bu izin tamamen isteğe bağlıdır. Yalnızca gelen bir çağrıyı "Mesaj Göndererek Reddet" (hızlı yanıt) seçeneğiyle reddettiğinizde veya Sürüş Modu otomatik SMS yanıtını kendi isteğinizle etkinleştirdiğinizde arayan numaraya SMS iletmek için kullanılır. Uygulama kısa mesaj gelen kutunuzu okumaz (<code>READ_SMS</code> izni talep edilmez).</p>
+
+        <h3 style="margin-top: 16px; margin-bottom: 6px;">e. Bluetooth, Bildirimler ve Kayan Çağrı Penceresi (BLUETOOTH_CONNECT, POST_NOTIFICATIONS, USE_FULL_SCREEN_INTENT &amp; SYSTEM_ALERT_WINDOW)</h3>
+        <p>Telefon görüşmeleri sırasında sesi kablosuz kulaklık veya araç kitine yönlendirmek, kilit ekranında gelen çağrı arayüzünü ve cevapsız arama hatırlatıcılarını göstermek ve isteğe bağlı kayan çağrı bildirim penceresini (floating banner) sunmak için kullanılır.</p>
+
+        <h2>2. Veri Güvenliği, Bulut Yedekleme Koruması ve Şifreli Yerel Yedekleme</h2>
         <ul>
-          <li><strong>Sıfır Sunucu İletişimi:</strong> Uygulamamızın kişisel verilerinizi topladığı veya sakladığı bir arka plan sunucusu (backend) bulunmamaktadır. Tüm ayarlarınız, engellenen numaralarınız ve arama geçmişiniz cihazınızın yerel SQLite/Room veritabanında saklanır.</li>
-          <li><strong>Şifreli Yerel Yedekleme:</strong> Yedekleme işlemi tamamen cihaz içinde gerçekleşir. Veriler AES algoritması ile şifrelenir ve dosya yalnızca kullanıcının kontrolünde cihazda tutulur.</li>
+          <li><strong>Sıfır Uzak Sunucu İletişimi:</strong> Uygulamamızın kişisel verilerinizi, rehberinizi veya arama geçmişinizi topladığı ya da sakladığı herhangi bir arka plan sunucusu (backend) bulunmamaktadır.</li>
+          <li><strong>Otomatik Bulut Yedeğinden Hariç Tutma:</strong> Kişisel rehber önbelleği, arama geçmişi veritabanı ve satın alma durumu dosyaları Android otomatik bulut yedeklemesinden ve cihazlar arası aktarımdan açıkça hariç tutulmuştur; yalnızca arayüz/tema tercihleri yedeklenir.</li>
+          <li><strong>AES Şifreli Yerel Yedekleme:</strong> Yedekleme aracı tamamen cihaz içinde çalışır. Veriler belirlediğiniz parola ile AES algoritması kullanılarak şifrelenir ve yalnızca sizin kontrolünüzde yerel olarak tutulur.</li>
         </ul>
 
-        <h2>3. Üçüncü Taraf Hizmetleri ve Reklamlar</h2>
-        <h3 style="margin-top: 16px; margin-bottom: 6px;">a. Google AdMob</h3>
-        <p>Uygulamada geliştirme maliyetlerini karşılamak ve ücretsiz deneyim sunmak amacıyla Google AdMob reklamları yer alabilir. Google AdMob, kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar sunabilmek için cihaz reklam kimliği (Google Advertising ID) gibi sınırlı teknik verileri toplayabilir.</p>
+        <h2>3. Üçüncü Taraf Hizmetleri, Reklamlar ve Kullanıcı Rızası</h2>
+        <h3 style="margin-top: 16px; margin-bottom: 6px;">a. Google AdMob ve AÇA/GDPR Rıza Yönetimi (Google UMP)</h3>
+        <p>Uygulamanın ücretsiz sürümünde geliştirme maliyetlerini desteklemek amacıyla Google AdMob yerel (native) reklamları gösterilebilir. Google AdMob; reklam sunumu, dolandırıcılık önleme ve ölçümleme amacıyla cihaz reklam kimliği (Google Advertising ID / <code>AD_ID</code>) ve temel cihaz tanı bilgilerini işleyebilir.</p>
+        <p>Avrupa Ekonomik Alanı (AÇA), Birleşik Krallık ve ilgili bölgelerdeki kullanıcılarımıza Google'ın sertifikalı <strong>User Messaging Platform (UMP)</strong> rıza ekranı sunulur. Kullanıcılarımız reklam kişiselleştirme tercihlerini diledikleri zaman uygulama içindeki <strong>Ayarlar &gt; Reklam Gizlilik Tercihleri</strong> menüsünden değiştirebilir veya geri çekebilir; ayrıca isteğe bağlı geliştirici desteği ile reklamları kalıcı olarak tamamen kapatabilir.</p>
         <ul>
           <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color: var(--brand-cyan);">Google Gizlilik ve Şartlar</a></li>
         </ul>
 
         <h3 style="margin-top: 16px; margin-bottom: 6px;">b. Google Play İçi Satın Alma (Google Play Billing)</h3>
-        <p>Geliştiriciye destek olmak amacıyla sunulan isteğe bağlı uygulama içi bağışlar ve satın alımlar tamamen Google Play Store altyapısı üzerinden işlenir. Kredi kartı ve ödeme bilgileriniz doğrudan Google tarafından korunur; tarafımızca bu bilgilere erişilemez veya saklanamaz.</p>
+        <p>Geliştiriciye destek olmak ve reklamsız sürümü kalıcı olarak etkinleştirmek amacıyla sunulan tek seferlik uygulama içi satın alımlar doğrudan Google Play Store faturalandırma altyapısı üzerinden işlenir. Kredi kartı ve ödeme bilgileriniz Google tarafından korunur; tarafımızca bu finansal bilgilere hiçbir şekilde erişilemez veya saklanamaz.</p>
 
         <h2>4. Çocukların Gizliliği</h2>
         <p>Uygulamamız 13 yaşın altındaki çocuklara yönelik değildir ve çocuklardan bilerek herhangi bir kişisel veri toplamamaktadır.</p>
 
         <h2>5. Verilerin Silinmesi</h2>
-        <p>Tüm veriler yerel olarak cihazınızda barındırıldığından, Android Ayarları &gt; Uygulamalar &gt; DialT9plus &gt; Depolama &gt; "Verileri Temizle" seçeneğini kullanarak veya uygulamayı telefonunuzdan kaldırarak tüm yerel verileri anında ve kalıcı olarak silebilirsiniz.</p>
+        <p>Tüm kişisel veriler yalnızca cihazınızda yerel olarak barındırıldığından; Android <strong>Ayarlar &gt; Uygulamalar &gt; Dial-T9-Plus &gt; Depolama &gt; Verileri Temizle</strong> adımını uygulayarak veya uygulamayı cihazınızdan kaldırarak tüm yerel veritabanı kayıtlarını anında ve kalıcı olarak silebilirsiniz.</p>
 
         <h2>6. İletişim</h2>
-        <p>Gizlilik politikamız ile ilgili her türlü soru, öneri veya geri bildiriminiz için bizimle iletişime geçebilirsiniz:</p>
+        <p>Gizlilik politikamız ile ilgili her türlü soru, öneri veya talebiniz için bizimle iletişime geçebilirsiniz:</p>
         <p><strong>E-posta:</strong> <a href="mailto:soltechinapps@gmail.com" style="color: var(--brand-cyan);">soltechinapps@gmail.com</a></p>
       </div>
 
@@ -128,51 +136,59 @@
 
       <!-- ENGLISH SECTION -->
       <div data-lang-block="en" id="en" class="legal-section">
-        <p><strong>DialT9plus</strong> ("the App", "we", "us") values your privacy. This Privacy Policy describes how we handle sensitive device permissions, user data, and privacy protection.</p>
+        <p><strong>Dialpad T9 Plus / Dial-T9-Plus</strong> (<code>com.soltechin.dialt9plus</code>, "the App", "we", "us") is built with a strict privacy-first architecture. This Privacy Policy explains which Android permissions are used, how your data is processed locally on your device, and how your privacy is safeguarded.</p>
 
-        <h2>1. Core Functionality &amp; Sensitive Permissions</h2>
-        <p>DialT9plus is a comprehensive phone dialer, T9 smart contact search, and call management application. To deliver its core features, the following system permissions are requested:</p>
+        <h2>1. Core Functionality &amp; Sensitive System Permissions</h2>
+        <p>The App functions as a Default Phone Handler, instant T9 contact dialer, built-in call screen, and on-device spam blocker. To deliver these core telephony features, the following permissions are processed strictly on your device:</p>
 
         <h3 style="margin-top: 16px; margin-bottom: 6px;">a. Call Logs (READ_CALL_LOG &amp; WRITE_CALL_LOG)</h3>
-        <p>Required to display incoming, outgoing, and missed call history directly within the dialer, organize call logs by contact, and enable one-tap callbacks.</p>
-        <p><strong>Important:</strong> All call history data is <strong>processed locally on your device</strong>. Your call records are never uploaded, collected, or shared with external servers or third parties.</p>
+        <p>Used to display incoming, outgoing, and missed call history in the Recents tab, group call records by contact, place one-tap callbacks, and delete call log entries when explicitly requested by you.</p>
+        <p><strong>Important:</strong> All call history data is <strong>processed 100% locally on your device</strong>. Your call records are never uploaded, collected, or shared with external servers or third parties.</p>
 
         <h3 style="margin-top: 16px; margin-bottom: 6px;">b. Contacts Access (READ_CONTACTS &amp; WRITE_CONTACTS)</h3>
-        <p>Required to provide instant T9 keypad search, match phone numbers with saved names, and allow adding or modifying contacts upon user instruction.</p>
-        <p><strong>Important:</strong> Contact information is read and cached strictly on your local device. Your contact list is never transmitted over the internet or sold.</p>
+        <p>Used to provide instant T9 predictive search across names, organizations, and phone numbers, match caller ID on incoming/active calls, and add or edit contacts at your explicit instruction.</p>
+        <p><strong>Important:</strong> Contact information is read and cached strictly on your local device. Your phonebook is never transmitted over the internet or sold.</p>
 
-        <h3 style="margin-top: 16px; margin-bottom: 6px;">c. Phone State &amp; Direct Calling (CALL_PHONE &amp; READ_PHONE_STATE)</h3>
-        <p>Used to place direct phone calls from the dialpad, manage Dual SIM preferences, and detect call connection/disconnection events for haptic feedback.</p>
+        <h3 style="margin-top: 16px; margin-bottom: 6px;">c. Default Phone Role, Call Management &amp; Local Spam Screening (ROLE_DIALER, CALL_PHONE, READ_PHONE_STATE, InCallService &amp; CallScreeningService)</h3>
+        <p>Used to initiate cellular calls, manage Dual SIM routing preferences, power the built-in incoming and in-call screens, and filter unwanted/blacklisted spam numbers completely offline on your device.</p>
 
-        <h2>2. Data Security &amp; Local Storage</h2>
+        <h3 style="margin-top: 16px; margin-bottom: 6px;">d. Optional Quick-Reply SMS (SEND_SMS)</h3>
+        <p>This permission is completely optional. It is used solely when you explicitly decline an incoming call with a quick-reply text message or actively enable Driving Mode auto-reply SMS. The App never reads your SMS inbox (<code>READ_SMS</code> is never requested).</p>
+
+        <h3 style="margin-top: 16px; margin-bottom: 6px;">e. Bluetooth, Notifications &amp; Floating Call Banner (BLUETOOTH_CONNECT, POST_NOTIFICATIONS, USE_FULL_SCREEN_INTENT &amp; SYSTEM_ALERT_WINDOW)</h3>
+        <p>Used to route in-call audio to Bluetooth headsets and vehicle hands-free kits, display lock-screen full-screen incoming call alerts and missed-call/callback reminders, and render the optional floating incoming call banner over other apps.</p>
+
+        <h2>2. Data Security, Cloud Backup Exclusion &amp; Encrypted Local Backup</h2>
         <ul>
-          <li><strong>Zero Server Transmission:</strong> We do not operate external backend servers to collect or store your personal information. Your configuration, blocklist, and history reside entirely in your device's local encrypted/Room database.</li>
-          <li><strong>Encrypted Local Backup:</strong> Backups are created on-device using AES encryption. Backup strings or files remain exclusively under your control.</li>
+          <li><strong>Zero Server Transmission:</strong> We do not operate any external backend servers to collect or store your contacts, call history, or personal data.</li>
+          <li><strong>Cloud Auto-Backup Exclusion:</strong> Cached contact/call databases and purchase state files are explicitly excluded from Android cloud auto-backup and device-to-device transfer rules; only non-personal UI layout preferences are backed up.</li>
+          <li><strong>AES-Encrypted Local Backup:</strong> Optional backups are encrypted on-device using AES with your chosen password and remain exclusively under your local control.</li>
         </ul>
 
-        <h2>3. Third-Party Services &amp; Advertising</h2>
-        <h3 style="margin-top: 16px; margin-bottom: 6px;">a. Google AdMob</h3>
-        <p>The App may display advertisements served by Google AdMob. Google AdMob may use device identifiers (such as the Google Advertising ID) to deliver personalized or non-personalized advertisements in compliance with Google's policies.</p>
+        <h2>3. Third-Party Services, Advertising &amp; User Consent</h2>
+        <h3 style="margin-top: 16px; margin-bottom: 6px;">a. Google AdMob &amp; EEA/UK Consent Management (Google UMP)</h3>
+        <p>To support free availability, the App may display native advertisements served by Google AdMob. Google AdMob may process device identifiers (such as the Google Advertising ID / <code>AD_ID</code>) and basic diagnostic signals for ad delivery, fraud prevention, and measurement in accordance with Google's policies.</p>
+        <p>Users in the European Economic Area (EEA), the United Kingdom, and applicable jurisdictions are presented with Google's certified <strong>User Messaging Platform (UMP)</strong> consent form. Where applicable, you can review, update, or withdraw your ad consent preferences at any time via <strong>Settings &gt; Ad Privacy Settings</strong> inside the App, or permanently disable all ads via optional one-time developer support.</p>
         <ul>
           <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color: var(--brand-cyan);">Google Privacy Policy</a></li>
         </ul>
 
         <h3 style="margin-top: 16px; margin-bottom: 6px;">b. Google Play In-App Billing</h3>
-        <p>Optional developer tip/support transactions are handled securely by Google Play Billing. We never collect, access, or store your credit card or financial information.</p>
+        <p>Optional one-time developer support purchases that unlock permanent ad-free access are processed securely by Google Play Billing. We never collect, access, or store your credit card or financial payment details.</p>
 
         <h2>4. Children's Privacy</h2>
         <p>The App is not directed at children under the age of 13, and we do not knowingly collect personal information from children.</p>
 
         <h2>5. Data Deletion</h2>
-        <p>Because all data resides exclusively on your local device, you can permanently erase all stored data at any time by going to Android Settings &gt; Apps &gt; DialT9plus &gt; Storage &gt; "Clear Data", or by uninstalling the application.</p>
+        <p>Because all personal data resides exclusively on your local device, you can permanently erase all local app data at any time via <strong>Android Settings &gt; Apps &gt; Dial-T9-Plus &gt; Storage &gt; Clear Data</strong>, or by uninstalling the application.</p>
 
         <h2>6. Contact Us</h2>
-        <p>If you have any questions or concerns regarding this Privacy Policy, please reach out to us at:</p>
+        <p>If you have any questions or inquiries regarding this Privacy Policy, please contact us at:</p>
         <p><strong>Email:</strong> <a href="mailto:soltechinapps@gmail.com" style="color: var(--brand-cyan);">soltechinapps@gmail.com</a></p>
       </div>
     </div>
   </div>
 
-  <script src="../../assets/js/main.js?v=11"></script>
+  <script src="../../assets/js/main.js?v=12"></script>
 </body>
 </html>
