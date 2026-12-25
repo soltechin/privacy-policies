@@ -19,24 +19,35 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
+      line-height: 1.68;
       padding: 32px 16px;
     }
     .container {
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 32px;
+      padding: 36px;
     }
-    h1, h2 { color: #f8fafc; margin-top: 1.5em; }
-    h1 { margin-top: 0; font-size: 1.8rem; }
-    h2 { font-size: 1.2rem; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    h1, h2, h3 { color: #f8fafc; }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 {
+      margin-top: 1.8em;
+      font-size: 1.22rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
     p, li { color: var(--text); }
     .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 24px; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    code {
+      background: rgba(15, 23, 42, 0.7);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
     .badge {
       display: inline-block;
       background: rgba(56, 189, 248, 0.15);
@@ -53,54 +64,84 @@
   <div class="container">
     <span class="badge">Soltechin Apps</span>
     <h1>Privacy Policy — SMSRulesPlus</h1>
-    <p class="meta">Effective Date: December 25, 2026 &middot; <a href="./index.html">App Home</a></p>
-
-    <p>
-      <strong>SMSRulesPlus</strong> is developed by <strong>Soltechin Apps</strong> as a Default SMS &amp; MMS Handler
-      application for Android. Your privacy is fundamental to how the app is built.
+    <p class="meta">
+      Effective Date: December 25, 2026 &middot;
+      <a href="https://soltechin.github.io/apps/smsrulesplus/">App Page</a> &middot;
+      <a href="https://soltechin.github.io/">Soltechin Apps</a>
     </p>
 
-    <h2>1. Local-Only Data Processing</h2>
     <p>
-      All SMS/MMS messages, contact lookups, and smart folder/rule classifications are processed
-      <strong>100% locally on your device</strong>. SMSRulesPlus does not operate any backend server and
-      does not transmit, upload, sell, or share your messages, phone numbers, or contacts with any third party.
+      <strong>SMSRulesPlus</strong> is developed and published by <strong>Soltechin Apps</strong> as a
+      <strong>Default SMS &amp; MMS Handler</strong> application for Android. Because SMS and MMS messages
+      contain sensitive personal communications, SMSRulesPlus is engineered from the ground up with a strict
+      <strong>zero-server, 100% on-device</strong> privacy architecture.
     </p>
 
-    <h2>2. Data Collection &amp; Analytics</h2>
+    <h2>1. Scope &amp; Core Functionality</h2>
+    <p>
+      SMSRulesPlus functions as your device's default messaging application. It allows you to send, receive,
+      read, search, archive, delete, and automatically organize SMS/MMS messages into smart folders
+      (such as Contacts, OTP Codes, Spending, Bills, Delivery, Education, Health, and Announcements) using
+      built-in and user-defined classification rules.
+    </p>
+
+    <h2>2. 100% On-Device Processing &amp; Zero Data Collection</h2>
     <ul>
-      <li><strong>No Personal Data Collected:</strong> We do not collect names, phone numbers, message contents, or device identifiers.</li>
-      <li><strong>No Third-Party Ads or Trackers:</strong> The app contains no advertising SDKs or third-party analytics trackers.</li>
+      <li><strong>No External Servers:</strong> SMSRulesPlus does not operate any backend server or cloud database.</li>
+      <li><strong>No Data Transmission:</strong> Your SMS/MMS message contents, attachments, sender/recipient phone numbers, contact names, and custom rules never leave your device.</li>
+      <li><strong>No Sale or Sharing:</strong> We do not collect, sell, rent, or share any personal or sensitive user data with third parties.</li>
+      <li><strong>No Ads or Trackers:</strong> SMSRulesPlus contains no advertising SDKs, no third-party analytics, and no behavioral tracking.</li>
+      <li><strong>Google Play Restricted Permissions Compliance:</strong> In strict compliance with Google Play's SMS/Call Log Permissions Policy, SMS/MMS data is used solely to provide core Default SMS/MMS Handler functionality and is never used for advertising, profiling, creditworthiness, or unrelated purposes.</li>
     </ul>
 
-    <h2>3. Permissions Used</h2>
-    <p>SMSRulesPlus requests only the permissions required to function as your Default SMS/MMS app:</p>
+    <h2>3. Permissions Requested &amp; Why They Are Needed</h2>
+    <p>SMSRulesPlus requests only the Android permissions strictly necessary to operate as a Default SMS/MMS app:</p>
     <ul>
-      <li><strong>SMS &amp; MMS (<code>READ_SMS</code>, <code>SEND_SMS</code>, <code>RECEIVE_SMS</code>, <code>RECEIVE_MMS</code>):</strong> Required to read, send, receive, organize, archive, and delete your messages.</li>
-      <li><strong>Contacts (<code>READ_CONTACTS</code>):</strong> Used locally on-device to display sender names and classify messages from saved contacts.</li>
-      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used to show incoming message alerts and quick actions (Reply, Mark as Read, Archive, Delete).</li>
+      <li><code>READ_SMS</code>, <code>SEND_SMS</code>, <code>RECEIVE_SMS</code>: Required to read existing messages, receive incoming SMS, and send replies or new messages.</li>
+      <li><code>RECEIVE_MMS</code>, <code>RECEIVE_WAP_PUSH</code>: Required to receive and display MMS/multimedia messages.</li>
+      <li><code>READ_CONTACTS</code>: Used locally on your device to match phone numbers to contact names and to classify messages from/to saved contacts. Contact data is never uploaded.</li>
+      <li><code>POST_NOTIFICATIONS</code>: Required on Android 13+ to display incoming message notifications and interactive quick actions (Reply, Mark as Read, Archive, Delete).</li>
     </ul>
 
-    <h2>4. Data Retention &amp; Deletion</h2>
+    <h2>4. Data Storage, Retention &amp; User Control</h2>
+    <ul>
+      <li>SMS and MMS messages are stored in Android's standard system Telephony provider on your device.</li>
+      <li>Your folder definitions, smart rules, and app preferences are stored locally in the app's private storage on your device.</li>
+      <li>You can archive, restore, or permanently delete messages at any time. Uninstalling SMSRulesPlus removes all app-local rules and preferences.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
     <p>
-      Because all data stays on your device in Android's standard SMS/MMS provider and local app preferences,
-      you have full control. Deleting messages in the app or uninstalling SMSRulesPlus removes all app-stored rules and preferences.
+      SMSRulesPlus is a general-purpose messaging utility and is not directed to children under the age of 13.
+      We do not knowingly collect any personal information from children.
     </p>
 
-    <h2>5. Contact</h2>
+    <h2>6. Changes to This Privacy Policy</h2>
     <p>
-      If you have questions about this Privacy Policy, please contact Soltechin Apps via
-      <a href="https://github.com/soltechin/SMSRulesPlus/issues" target="_blank" rel="noopener">GitHub Issues</a>.
+      If we update this Privacy Policy, the revised version will be posted on this page with an updated effective date.
     </p>
 
-    <hr style="border: 0; border-top: 1px solid var(--border); margin: 36px 0;" />
-
-    <h2>Gizlilik Politikası (Türkçe Özet)</h2>
+    <h2>7. Contact</h2>
     <p>
-      <strong>SMSRulesPlus</strong>, Soltechin Apps tarafından geliştirilen bir Varsayılan SMS/MMS uygulamasıdır.
-      Tüm SMS/MMS mesajlarınız, kişi eşleştirmeleri ve akıllı klasör kuralları <strong>tamamen cihazınız içinde (yerel olarak)</strong> işlenir.
-      Hiçbir mesaj içeriği, telefon numarası veya kişisel veri dış sunuculara gönderilmez, toplanmaz veya üçüncü taraflarla paylaşılmaz.
+      For privacy questions or support, please contact <strong>Soltechin Apps</strong> via
+      <a href="https://github.com/soltechin/SMSRulesPlus/issues" target="_blank" rel="noopener">GitHub Issues</a>
+      or visit <a href="https://soltechin.github.io/">https://soltechin.github.io/</a>.
     </p>
+
+    <hr style="border: 0; border-top: 1px solid var(--border); margin: 40px 0;" />
+
+    <h2>Gizlilik Politikası ve KVKK Aydınlatma Metni (Türkçe)</h2>
+    <p>
+      <strong>SMSRulesPlus</strong>, Soltechin Apps tarafından Android için geliştirilmiş bir
+      <strong>Varsayılan SMS/MMS Uygulamasıdır</strong>.
+    </p>
+    <ul>
+      <li><strong>Tamamen Yerel İşleme:</strong> Tüm SMS/MMS içerikleri, ekler, telefon numaraları, kişi eşleştirmeleri ve akıllı klasör kuralları %100 cihazınız içinde işlenir.</li>
+      <li><strong>Veri Toplama ve Paylaşım Yok:</strong> Hiçbir mesaj içeriği, kişi bilgisi veya kişisel veri dış sunuculara aktarılmaz, toplanmaz, satılmaz veya üçüncü taraflarla paylaşılmaz.</li>
+      <li><strong>Reklam ve Takip Yok:</strong> Uygulamada reklam SDK'sı veya üçüncü taraf analitik/takip aracı bulunmaz.</li>
+      <li><strong>İzinlerin Kullanım Amacı:</strong> <code>READ_SMS</code>, <code>SEND_SMS</code>, <code>RECEIVE_SMS</code>, <code>RECEIVE_MMS</code>, <code>READ_CONTACTS</code> ve <code>POST_NOTIFICATIONS</code> izinleri yalnızca varsayılan SMS/MMS gönderme, alma, yerel sınıflandırma ve bildirim aksiyonları (Cevapla, Okundu Yap, Arşivle, Sil) için kullanılır.</li>
+      <li><strong>Kullanıcı Kontrolü:</strong> Mesajları uygulama içinden silebilir/arşivleyebilir, uygulamayı kaldırdığınızda tüm yerel kural ve tercihlerin silinmesini sağlayabilirsiniz.</li>
+    </ul>
   </div>
 </body>
 </html>
